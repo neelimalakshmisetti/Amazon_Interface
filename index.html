@@ -1,0 +1,385 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prime Video Clone</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#00050d;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:#0f171e;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:17px;
+}
+
+.nav-icons{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.join-btn{
+    background:#1a98ff;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* Hero Section */
+
+.hero-section{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    min-height:100vh;
+}
+
+.hero-left{
+    width:45%;
+    padding:70px;
+}
+
+.hero-left h1{
+    font-size:65px;
+    margin-bottom:25px;
+}
+
+.hero-left p{
+    font-size:28px;
+    line-height:1.5;
+    margin-bottom:30px;
+}
+
+.hero-left button{
+    padding:18px 30px;
+    border:none;
+    border-radius:10px;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.hero-right{
+    width:55%;
+}
+
+.hero-right img{
+    width:100%;
+    height:100vh;
+    object-fit:cover;
+}
+
+/* Rental Section */
+
+.rental-section{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    min-height:100vh;
+}
+
+.rental-left{
+    width:45%;
+    padding:70px;
+}
+
+.rental-left h1{
+    font-size:60px;
+    margin-bottom:25px;
+}
+
+.rental-left p{
+    font-size:28px;
+    margin-bottom:30px;
+}
+
+.rental-left button{
+    padding:18px 30px;
+    border:none;
+    border-radius:10px;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.rental-right{
+    width:55%;
+}
+
+.rental-right img{
+    width:100%;
+    height:100vh;
+    object-fit:cover;
+}
+
+/* Subscription Section */
+
+.subscription-section{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:100vh;
+}
+
+.subscription-left{
+    width:45%;
+    padding:70px;
+}
+
+.subscription-left h1{
+    font-size:60px;
+    line-height:1.2;
+    margin-bottom:30px;
+}
+
+.subscription-left p{
+    font-size:24px;
+    line-height:1.6;
+}
+
+.subscription-right{
+    width:55%;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    padding:50px;
+}
+
+.channel-card{
+    background:linear-gradient(to right,#2c8ac5,#142f73);
+    height:160px;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:32px;
+    font-weight:bold;
+    text-align:center;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.channel-card:hover{
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+    background:#111;
+    text-align:center;
+    padding:40px;
+}
+
+.footer-logo{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.footer-links{
+    margin-bottom:20px;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:#4ea3ff;
+    margin:0 10px;
+}
+
+footer p{
+    color:#999;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+    <div class="logo">prime video</div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Free to me</a></li>
+        <li><a href="#">Movies</a></li>
+        <li><a href="#">TV Shows</a></li>
+        <li><a href="#">Live TV</a></li>
+        <li><a href="#">Subscriptions</a></li>
+    </ul>
+
+    <div class="nav-icons">
+        <span>🔍</span>
+        <span>EN</span>
+        <span>☰</span>
+        <span>👤</span>
+        <button class="join-btn">Join Prime</button>
+    </div>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero-section">
+
+    <div class="hero-left">
+        <h1>Welcome to Prime Video</h1>
+
+        <p>
+            Join Prime to watch the latest movies,
+            TV shows and award-winning Amazon Originals.
+        </p>
+
+        <button>Sign in to join Prime</button>
+    </div>
+
+    <div class="hero-right">
+        <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2019/MLP.jpg">
+    </div>
+
+</section>
+
+<!-- Rental Section -->
+
+<section class="rental-section">
+
+    <div class="rental-left">
+
+        <h1>Movie rentals on Prime Video</h1>
+
+        <p>
+            Early Access to new movies,
+            before digital subscription.
+        </p>
+
+        <button>Rent now</button>
+
+    </div>
+
+    <div class="rental-right">
+        <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2021/X-site/MLP/TVOD/TVOD_MLP_Right._SX1440_CR575,0,865,675_QL80_AC_FP_.jpg">
+    </div>
+
+</section>
+
+<!-- Subscription Section -->
+
+<section class="subscription-section">
+
+    <div class="subscription-left">
+
+        <h1>
+            Your favorite subscriptions
+            all in one place
+        </h1>
+
+        <p>
+            Customers can subscribe to get access to a variety
+            of premium and specialty content, easily accessible
+            within the Prime Video app.
+        </p>
+
+    </div>
+
+    <div class="subscription-right">
+
+        <div class="channel-card">Apple TV</div>
+
+        <div class="channel-card">
+            Movie<br>Sphere+
+        </div>
+
+        <div class="channel-card">
+            Lionsgate<br>Play
+        </div>
+
+        <div class="channel-card">
+            Goldmines<br>Play
+        </div>
+
+        <div class="channel-card">
+            Anime Times
+        </div>
+
+        <div class="channel-card">
+            ManoramaMAX
+        </div>
+
+        <div class="channel-card">
+            Chaupal
+        </div>
+
+        <div class="channel-card">
+            BBC Player
+        </div>
+
+        <div class="channel-card">
+            NBA League Pass
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <div class="footer-logo">
+        prime video
+    </div>
+
+    <div class="footer-links">
+        <a href="#">Terms and Privacy Notice</a>
+        <a href="#">Send us feedback</a>
+        <a href="#">Help</a>
+    </div>
+
+    <p>
+        © 1996-2026, Amazon.com, Inc. or its affiliates
+    </p>
+
+</footer>
+
+</body>
+</html>
